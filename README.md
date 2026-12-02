@@ -49,7 +49,8 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 Thus, the given sketch is drawn and drafted using Fusion 360 tool.
 
-<img width="801" height="563" alt="Screenshot 2026-11-30 091310" src="https://github.com/user-attachments/assets/e4e5c329-c834-487b-bc15-23403cb5a7ec" />
+<img width="1017" height="721" alt="Screenshot 2026-12-02 153933" src="https://github.com/user-attachments/assets/e7a5ec7d-1d13-4222-a65d-7d6989d3cde7" />
+
 
 
 
